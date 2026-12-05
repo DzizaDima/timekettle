@@ -15,10 +15,10 @@
         "buttons_GhtUUT": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop the sale",
+            "button_label_1": "Shop now",
             "button_link_1": "shopify://collections/all",
             "button_style_secondary_1": false,
-            "button_label_2": "Button label",
+            "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
           }
@@ -67,7 +67,7 @@
         "buttons_FJrHMV"
       ],
       "custom_css": [
-        "@media screen and (min-width: 750px) {* {display: none !important; } }"
+        "@media screen and (min-width: 750px) {* {display: none !important; }}"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_mobile.png",

@@ -28,11 +28,11 @@
         "buttons_GhtUUT"
       ],
       "custom_css": [
-        "[class*=\"overlay\"],[class*=\"gradient\"],[class*=\"scrim\"] {background: transparent !important; background-image: none !important;}",
-        "*::before,*::after {background-image: none !important;}",
-        "a + a {display: none !important;}",
-        "a,a:hover,a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important;}",
-        "@media screen and (max-width: 749px) {* {display: none !important; }}"
+        "[class*=overlay],[class*=gradient],[class*=scrim]{background:none!important}",
+        "*::before,*::after{background-image:none!important}",
+        "a+a,a::before,a::after{display:none!important}",
+        "a{background:linear-gradient(135deg,#4a6cff,#2f55e4)!important;border:0!important;outline:0!important;color:#fff!important;font-weight:700!important;box-shadow:0 10px 24px #2f55e466!important}",
+        "@media(max-width:749px){*{display:none!important}}"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_desktop.png",
@@ -67,11 +67,11 @@
         "buttons_FJrHMV"
       ],
       "custom_css": [
-        "[class*=\"overlay\"], [class*=\"gradient\"], [class*=\"scrim\"] {background: transparent !important; background-image: none !important; opacity: 0 !important; }",
-        "*::before, *::after {background-image: none !important; }",
-        "a + a {display: none !important; }",
-        "a, a:hover, a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important; }",
-        "@media screen and (min-width: 750px) {* {display: none !important; } }"
+        "[class*=\"overlay\"],[class*=\"gradient\"],[class*=\"scrim\"] {background: transparent !important; background-image: none !important; opacity: 0 !important;}",
+        "*::before,*::after {background-image: none !important;}",
+        "a + a {display: none !important;}",
+        "a,a:hover,a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important;}",
+        "@media screen and (min-width: 750px) {* {display: none !important; }}"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_mobile.png",

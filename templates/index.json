@@ -28,11 +28,11 @@
         "buttons_GhtUUT"
       ],
       "custom_css": [
-        "[class*=\"overlay\"], [class*=\"gradient\"], [class*=\"scrim\"] {background: transparent !important; background-image: none !important; }",
-        "*::before, *::after {background-image: none !important; }",
-        "a + a {display: none !important; }",
-        "a, a:hover, a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important; }",
-        "@media screen and (max-width: 749px) {* {display: none !important; } }"
+        "[class*=\"overlay\"],[class*=\"gradient\"],[class*=\"scrim\"] {background: transparent !important; background-image: none !important;}",
+        "*::before,*::after {background-image: none !important;}",
+        "a + a {display: none !important;}",
+        "a,a:hover,a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important;}",
+        "@media screen and (max-width: 749px) {* {display: none !important; }}"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_desktop.png",
@@ -67,7 +67,11 @@
         "buttons_FJrHMV"
       ],
       "custom_css": [
-        "@media screen and (min-width: 750px) {* {display: none !important; }}"
+        "[class*=\"overlay\"], [class*=\"gradient\"], [class*=\"scrim\"] {background: transparent !important; background-image: none !important; opacity: 0 !important; }",
+        "*::before, *::after {background-image: none !important; }",
+        "a + a {display: none !important; }",
+        "a, a:hover, a:focus {background: #e3101f !important; border: 2px solid #e3101f !important; outline: none !important; box-shadow: none !important; color: #ffffff !important; font-weight: 700 !important; }",
+        "@media screen and (min-width: 750px) {* {display: none !important; } }"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_mobile.png",

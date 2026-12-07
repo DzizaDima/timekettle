@@ -31,7 +31,7 @@
         "feature-3": {
           "type": "feature",
           "settings": {
-            "icon": "check",
+            "icon": "tick",
             "text": "No Customs Fees"
           }
         },

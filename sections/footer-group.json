@@ -15,9 +15,11 @@
       "type": "main-footer",
       "settings": {
         "color_scheme": "scheme-1",
+        "logo": "shopify://shop_images/Timekettle_Authorized_logo.png",
         "logo_width": 200,
         "show_newsletter": true,
         "newsletter_heading": "Sign up now — for news and exclusive offers",
+        "email_placeholder": "Your email",
         "menu": "main-menu",
         "social_facebook_link": "https://www.facebook.com/TimekettleTech",
         "social_instagram_link": "https://www.instagram.com/timekettletech",
@@ -27,6 +29,7 @@
         "social_linkedin_link": "https://www.linkedin.com/company/timekettle",
         "copyright_text": "Timekettle. All rights reserved",
         "show_payment_icons": true,
+        "payment_icons": "american_express, apple_pay, google_pay, master, visa, paypal, bancontact, diners_club, discover, shopify_pay",
         "padding_top": 40,
         "padding_bottom": 40
       }

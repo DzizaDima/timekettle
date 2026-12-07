@@ -67,11 +67,11 @@
         "buttons_FJrHMV"
       ],
       "custom_css": [
-        "[class*=overlay],[class*=gradient],[class*=scrim]{background:none!important}",
-        "*::before,*::after{background-image:none!important}",
-        "a+a,a::before,a::after{display:none!important}",
-        "a{background:linear-gradient(135deg,#4a6cff,#2f55e4)!important;border:0!important;outline:0!important;color:#fff!important;font-weight:700!important;box-shadow:0 10px 24px #2f55e466!important}",
-        "@media(min-width:750px){*{display:none!important}}"
+        "[class*=\"overlay\"],[class*=\"gradient\"],[class*=\"scrim\"] {background: none !important;}",
+        "*::before,*::after {background-image: none !important;}",
+        "a + a,a::before,a::after {display: none !important;}",
+        "a {background: linear-gradient(135deg, #4a6cff, #2f55e4) !important; border: 0 !important; outline: 0 !important; color: #fff !important; font-weight: 700 !important; box-shadow: 0 10px 24px #2f55e466 !important;}",
+        "@media (min-width: 750px) {* {display: none !important; }}"
       ],
       "settings": {
         "image": "shopify://shop_images/Main_banner_mobile.png",
@@ -315,6 +315,98 @@
         "mobile_content_alignment": "center",
         "show_text_below": false
       }
+    },
+    "collapsible_content_M46KUU": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_Pin7f7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Which model should I choose?",
+            "icon": "check_mark",
+            "row_content": "<p>W4 Pro for business and phone calls. W4 Plus for travel and calls. T1 for simple handheld use, ideal for seniors. LiveTalk for the best price. X1 for group meetings.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pwCEQa": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I return it?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes, within 14 days from the day you receive it.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DU9WEW": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I contact you?",
+            "icon": "check_mark",
+            "row_content": "<p>Email us at timekettle.uk@gmail.com and we reply within 24 hours. Timekettle UK is operated by AI TRANSLATE TECH LTD (Company No. 17547348), registered in England and Wales.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_YTc7hk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I buy Timekettle in the UK?",
+            "icon": "check_mark",
+            "row_content": "<p>Right here at timekettle.co.uk. We are an authorised Timekettle retailer with stock in the UK, same-day dispatch before 2pm and 1–2 day delivery.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7FbYQM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Will I pay customs fees?",
+            "icon": "check_mark",
+            "row_content": "<p>No. All items ship from the UK, prices are in GBP and all taxes are included.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3XQf4L": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How fast is delivery?",
+            "icon": "check_mark",
+            "row_content": "<p>Order by 2pm for same-day dispatch. Delivery takes 1–2 business days, free and tracked.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9ripg7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is there UK support and warranty?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes. You get UK-based support by email and a 1-year warranty.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_Pin7f7",
+        "collapsible_row_pwCEQa",
+        "collapsible_row_DU9WEW",
+        "collapsible_row_YTc7hk",
+        "collapsible_row_7FbYQM",
+        "collapsible_row_3XQf4L",
+        "collapsible_row_9ripg7"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -326,6 +418,7 @@
     "made_for_real",
     "buy_with_confidence",
     "model_finder",
-    "less_translating"
+    "less_translating",
+    "collapsible_content_M46KUU"
   ]
 }

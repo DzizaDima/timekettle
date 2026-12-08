@@ -418,5 +418,11 @@
         }
       }
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      ".price--on-sale .price-item--sale,.price--on-sale .price-item--last{color:#C62828!important;font-weight:700}",
+      ".price--on-sale s,.price--on-sale .price-item--regular{color:#888!important}"
+    ]
   }
 }

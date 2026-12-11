@@ -275,7 +275,7 @@
             "image": "shopify://shop_images/pp-w4-plus-f93049e9c6.jpg",
             "caption": "Caption",
             "heading": "Stay Connected — Online or Off.",
-            "text": "<p>No Wi‑Fi? No problem. With offline support for 13 major language pairs, your conversations stay seamless, secure, and uninterrupted — even when you're off the grid. Built for business travelers and global professionals who demand privacy and reliability, wherever the road takes you.</p>",
+            "text": "<p>No Wi‑Fi? No problem. With offline support for 25 major language pairs, your conversations stay seamless, secure, and uninterrupted — even when you're off the grid. Built for business travelers and global professionals who demand privacy and reliability, wherever the road takes you.</p>",
             "button_label": "Button label",
             "button_link": ""
           }
@@ -1064,7 +1064,7 @@
           "settings": {
             "heading": "How many languages are supported? Is offline translation available?",
             "icon": "question_mark",
-            "row_content": "<p>Online: 54 languages and 108 accents.</p><p>Offline: 13 language pairs — all free to download. Supported pairs: CN ↔ EN/JP/KR/FR/DE/ES/RU and EN ↔ CN/JP/KR/FR/DE/ES/RU.</p><p>✅ Offline supported: Two‑Person Conversation and On‑Site Listening.</p><p>❌ Internet required: Call Translation and Audio & Video Translation.</p>",
+            "row_content": "<p>Online: 54 languages and 108 accents.</p><p>Offline: 25 language pairs — all free to download. Supported pairs: CN ↔ EN/JP/KR/FR/DE/ES/RU and EN ↔ CN/JP/KR/FR/DE/ES/RU.</p><p>✅ Offline supported: Two‑Person Conversation and On‑Site Listening.</p><p>❌ Internet required: Call Translation and Audio & Video Translation.</p>",
             "page": ""
           }
         },

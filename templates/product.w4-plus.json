@@ -40,7 +40,7 @@
         "highlights": {
           "type": "highlights",
           "settings": {
-            "items": "54 Languages with 106 Accents\nReal-Time AI Translation\nOffline Translation Packs\nUK Warranty and Customer Support"
+            "items": "54 Languages with 108 Accents\nReal-Time AI Translation\nOffline Translation Packs\nUK Warranty and Customer Support"
           }
         },
         "variant_picker": {
@@ -263,7 +263,7 @@
           "settings": {
             "image": "shopify://shop_images/pp-w4-plus-ea787d13be.jpg",
             "caption": "Caption",
-            "heading": "54 Languages. 106 Accents. And Counting.",
+            "heading": "54 Languages. 108 Accents. And Counting.",
             "text": "<p>Our expanding language library already covers over 90% of the world’s population — with high‑precision dialect recognition that captures local nuances. Wherever you go, speak with confidence, knowing our system continuously learns and updates to keep pace with the real world.</p>",
             "button_label": "Button label",
             "button_link": ""
@@ -411,7 +411,7 @@
         "b1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "106 Accents",
+            "heading": "108 Accents",
             "icon": "question_mark",
             "row_content": "<p>Arabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (United Kingdom, Ireland, USA, Canada, Australia, New Zealand, India, Philippines, South Africa, Kenya, Tanzania, Nigeria, Ghana, Singapore);French (France, Canada);Portuguese (Portugal, Brazil);Spanish (Spain, USA, Mexico, Honduras, Nicaragua, Panama, Costa Rica, Argentina, Chile, Bolivia, Colombia, Dominican, Ecuador, Guatemala, Peru, Puerto Rico, Paraguay, Uruguay, Venezuela, Salvador);Tamil (India, Singapore, Sri Lanka, Malaysia);Urdu (Pakistan, India).Swahili (Kenya, Tanzania)</p>",
             "page": ""
@@ -434,7 +434,7 @@
       ],
       "settings": {
         "caption": "",
-        "heading": "54 Languages and 106 Accents",
+        "heading": "54 Languages and 108 Accents",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "section",
@@ -1064,7 +1064,7 @@
           "settings": {
             "heading": "How many languages are supported? Is offline translation available?",
             "icon": "question_mark",
-            "row_content": "<p>Online: 54 languages and 106 accents.</p><p>Offline: 13 language pairs — all free to download. Supported pairs: CN ↔ EN/JP/KR/FR/DE/ES/RU and EN ↔ CN/JP/KR/FR/DE/ES/RU.</p><p>✅ Offline supported: Two‑Person Conversation and On‑Site Listening.</p><p>❌ Internet required: Call Translation and Audio & Video Translation.</p>",
+            "row_content": "<p>Online: 54 languages and 108 accents.</p><p>Offline: 13 language pairs — all free to download. Supported pairs: CN ↔ EN/JP/KR/FR/DE/ES/RU and EN ↔ CN/JP/KR/FR/DE/ES/RU.</p><p>✅ Offline supported: Two‑Person Conversation and On‑Site Listening.</p><p>❌ Internet required: Call Translation and Audio & Video Translation.</p>",
             "page": ""
           }
         },
@@ -1109,7 +1109,7 @@
           "settings": {
             "heading": "What is Babel OS 3.0? How does it improve translation quality?",
             "icon": "question_mark",
-            "row_content": "<p>Babel OS 3.0 is Timekettle's proprietary end‑to‑end AI translation system, purpose‑built for the W4 Plus — handling everything from speech recognition to final output. It delivers three major upgrades over the previous generation:</p><p>More accurate — A large language model (LLM) drives the entire translation reasoning process, boosting accuracy by ≥30%. Built‑in AI Refine and error correction ensure even long or casual sentences sound natural and fluent.</p><p>Faster & more stable — Auto‑matches the optimal engine for each language, with global server nodes maintaining stable connections even on weak networks. Seamless switching between online and offline modes.</p><p>Broader & more native — Supports 54 languages and 106 accents, delivering idiomatic results even for less commonly spoken languages.</p><p>In short: It's smarter, faster, and sounds more like you.</p>",
+            "row_content": "<p>Babel OS 3.0 is Timekettle's proprietary end‑to‑end AI translation system, purpose‑built for the W4 Plus — handling everything from speech recognition to final output. It delivers three major upgrades over the previous generation:</p><p>More accurate — A large language model (LLM) drives the entire translation reasoning process, boosting accuracy by ≥30%. Built‑in AI Refine and error correction ensure even long or casual sentences sound natural and fluent.</p><p>Faster & more stable — Auto‑matches the optimal engine for each language, with global server nodes maintaining stable connections even on weak networks. Seamless switching between online and offline modes.</p><p>Broader & more native — Supports 54 languages and 108 accents, delivering idiomatic results even for less commonly spoken languages.</p><p>In short: It's smarter, faster, and sounds more like you.</p>",
             "page": ""
           }
         },

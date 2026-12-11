@@ -443,7 +443,7 @@
     "s08_collapsible_content": {
       "type": "collapsible-content",
       "settings": {
-        "heading": "54 Languages and 106 Accents",
+        "heading": "54 Languages and 108 Accents",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "section",
@@ -465,7 +465,7 @@
         "b1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "106 Accents",
+            "heading": "108 Accents",
             "icon": "question_mark",
             "row_content": "<p>Arabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (United Kingdom, Ireland, USA, Canada, Australia, New Zealand, India, Philippines, South Africa, Kenya, Tanzania, Nigeria, Ghana, Singapore);French (France, Canada);Portuguese (Portugal, Brazil);Spanish (Spain, USA, Mexico, Honduras, Nicaragua, Panama, Costa Rica, Argentina, Chile, Bolivia, Colombia, Dominican, Ecuador, Guatemala, Peru, Puerto Rico, Paraguay, Uruguay, Venezuela, Salvador);Tamil (India, Singapore, Sri Lanka, Malaysia);Urdu (Pakistan, India).Swahili (Kenya, Tanzania)</p>"
           }
@@ -708,7 +708,7 @@
           "settings": {
             "heading": "What languages does this W4 Pro translator support?",
             "icon": "question_mark",
-            "row_content": "<p>Here are all 54 languages and 106 accents that it can support. Language: Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / VietnameseArabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (Un</p>"
+            "row_content": "<p>Here are all 54 languages and 108 accents that it can support. Language: Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / VietnameseArabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (Un</p>"
           }
         },
         "b2": {

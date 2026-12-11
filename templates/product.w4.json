@@ -172,7 +172,7 @@
           "type": "card",
           "settings": {
             "icon": "check",
-            "title": "54 Languages & 106 Accents",
+            "title": "54 Languages & 108 Accents",
             "text": "",
             "image": "shopify://shop_images/pp-w4-2312b19900.png"
           }
@@ -328,7 +328,7 @@
     "s05_collapsible_content": {
       "type": "collapsible-content",
       "settings": {
-        "heading": "54 Languages and 106 Accents",
+        "heading": "54 Languages and 108 Accents",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "section",
@@ -350,7 +350,7 @@
         "b1": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "106 Accents",
+            "heading": "108 Accents",
             "icon": "question_mark",
             "row_content": "<p>Arabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (United Kingdom, Ireland, USA, Canada, Australia, New Zealand, India, Philippines, South Africa, Kenya, Tanzania, Nigeria, Ghana, Singapore);French (France, Canada);Portuguese (Portugal, Brazil);Spanish (Spain, USA, Mexico, Honduras, Nicaragua, Panama, Costa Rica, Argentina, Chile, Bolivia, Colombia, Dominican, Ecuador, Guatemala, Peru, Puerto Rico, Paraguay, Uruguay, Venezuela, Salvador);Tamil (India, Singapore, Sri Lanka, Malaysia);Urdu (Pakistan, India).Swahili (Kenya, Tanzania)</p>"
           }

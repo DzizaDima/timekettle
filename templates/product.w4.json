@@ -172,7 +172,7 @@
           "type": "card",
           "settings": {
             "icon": "check",
-            "title": "52 Languages & 106 Accents",
+            "title": "54 Languages & 106 Accents",
             "text": "",
             "image": "shopify://shop_images/pp-w4-2312b19900.png"
           }
@@ -280,7 +280,7 @@
     "s04_multicolumn": {
       "type": "multicolumn",
       "settings": {
-        "title": "Speak 52 Languages to the World, Talk Globally",
+        "title": "Speak 54 Languages to the World, Talk Globally",
         "heading_size": "h1",
         "image_width": "full",
         "image_ratio": "adapt",
@@ -328,7 +328,7 @@
     "s05_collapsible_content": {
       "type": "collapsible-content",
       "settings": {
-        "heading": "52 Languages and 106 Accents",
+        "heading": "54 Languages and 106 Accents",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "section",
@@ -342,7 +342,7 @@
         "b0": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "52 Languages",
+            "heading": "54 Languages",
             "icon": "question_mark",
             "row_content": "<p>Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / Vietnamese</p>"
           }
@@ -518,7 +518,7 @@
           "settings": {
             "image": "shopify://shop_images/pp-w4-ebb2941884.png",
             "title": "AI Voice Cloning",
-            "text": "<p>Let People Hear you, Not the Translator When robotic tones flatten \"I miss you\", Al Voice Cloning carries your laughter and sighs across 52 languages, ensuring your loved ones communicate with you, not the robot.</p>"
+            "text": "<p>Let People Hear you, Not the Translator When robotic tones flatten \"I miss you\", Al Voice Cloning carries your laughter and sighs across 54 languages, ensuring your loved ones communicate with you, not the robot.</p>"
           }
         }
       },

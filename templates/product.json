@@ -36,7 +36,7 @@
         "highlights": {
           "type": "highlights",
           "settings": {
-            "items": "52 Languages with 106 Accents\nReal-Time AI Translation\nOffline Translation Packs\nUK Warranty and Customer Support"
+            "items": "54 Languages with 106 Accents\nReal-Time AI Translation\nOffline Translation Packs\nUK Warranty and Customer Support"
           }
         },
         "variant_picker": {
@@ -434,7 +434,7 @@
           "type": "card",
           "settings": {
             "icon": "pin",
-            "title": "52 Languages",
+            "title": "54 Languages",
             "text": "Online translation covering 95% of the world's population."
           }
         },
@@ -462,7 +462,7 @@
       ],
       "settings": {
         "color_scheme": "scheme-3",
-        "heading": "52 Languages and 106 Accents",
+        "heading": "54 Languages and 106 Accents",
         "button_label": "",
         "button_link": "",
         "columns_desktop": 3,
@@ -682,7 +682,7 @@
           "settings": {
             "heading": "What languages does this W4 Pro translator support?",
             "icon": "none",
-            "row_content": "<p>Here are all 52 languages and 106 accents that it can support. Language: Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / VietnameseArabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (Un</p>",
+            "row_content": "<p>Here are all 54 languages and 106 accents that it can support. Language: Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / VietnameseArabic (Egypt, Algeria, Tunisia, Morocco, Saudi Arabia, Oman, United Arab Emirates, Qatar, Bahrain, Iraq, Jordan, Kuwait, Lebanon, Palestine, Israel);Chinese (Simplified, Traditional, Cantonese);English (Un</p>",
             "page": ""
           }
         },

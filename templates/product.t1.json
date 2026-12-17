@@ -619,7 +619,7 @@
     "s11_languages_scrolling": {
       "type": "languages-scrolling",
       "settings": {
-        "show_heading": true,
+        "subheading": "54 languages and 108 regional accents — so you're always understood, no matter how you speak.", "show_heading": true,
         "background": "#eff4ff",
         "text_color": "#131313",
         "label_color": "#3456e6",

@@ -160,7 +160,7 @@
           "type": "card",
           "settings": {
             "icon": "check",
-            "title": "44 Pairs Offline Language Packs",
+            "title": "53 Pairs Offline Language Packs",
             "text": "",
             "image": "shopify://shop_images/pp-t1-da215ea3ad.png"
           }
@@ -371,7 +371,7 @@
           "settings": {
             "image": "shopify://shop_images/pp-t1-e143633154.jpg",
             "heading": "Offline Translation",
-            "text": "<p>NEW T1 supports 44 pairs of language offline packs. In areas without a network, it still provides accurate translation with zero communication barriers. Chinese ⇆ English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian, Arabic</p>"
+            "text": "<p>NEW T1 supports 53 pairs of language offline packs. In areas without a network, it still provides accurate translation with zero communication barriers. Chinese ⇆ English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian, Arabic</p>"
           }
         }
       },
@@ -417,7 +417,7 @@
         "b2": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "44 Pairs of Language Offline Packs",
+            "heading": "53 Pairs of Language Offline Packs",
             "icon": "question_mark",
             "row_content": "<p>Chinese ⇆ English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian, Arabic</p><p>English ⇆ Chinese, Japanese, Korean, Thai, French, Italian, Spanish, German, Russian, Arabic</p><p>Spanish ⇆ Chinese, English, Japanese, Korean, Thai, German, French, Italian, Russian, Arabic</p><p>Arabic ⇆ Chinese, English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian</p><p>Russian ⇆ Chinese, English, Korean, Spanish, German, French, Italian, Arabic</p><p>German ⇆ Chinese, English, Japanese, Spanish, French, Italian, Russian, Arabic</p><p>Korean ⇆ Chinese, English, Japanese, Spanish, Thai, Russian, Arabic</p><p>Japanese ⇆ Chinese, English, Korean, Spanish, Thai, German, Arabic</p><p>Italian ⇆ Chinese, English, Spanish, German, Russian, Arabic</p><p>Thai ⇆ Chinese, English, Japanese, Korean, Spanish, Arabic</p><p>French ⇆ Chinese, English, Spanish, German, Russian, Arabic</p>"
           }
@@ -447,7 +447,7 @@
         "b0": {
           "type": "heading",
           "settings": {
-            "heading": "44 Pairs of Language Offline Packs",
+            "heading": "53 Pairs of Language Offline Packs",
             "heading_size": "h1"
           }
         }
@@ -589,7 +589,7 @@
           "settings": {
             "heading": "What languages does T1 support Offline?",
             "icon": "question_mark",
-            "row_content": "<p>44 Pairs of Language Offline Packs</p><p>Chinese ⇆ English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian, Arabic</p><p>English ⇆ Chinese, Japanese, Korean, Thai, French, Italian, Spanish, German, Russian, Arabic</p><p>Spanish ⇆ Chinese, English, Japanese, Korean, Thai, German, French, Italian, Russian, Arabic</p><p>Arabic ⇆ Chinese, English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian</p><p>Russian ⇆ Chinese, English, Korean, Spanish, German, French, Italian, Arabic</p><p>German ⇆ Chinese, English, Japanese, Spanish, French, Italian, Russian, Arabic</p><p>Korean ⇆ Chinese, English, Japanese, Spanish, Thai, Russian, Arabic</p><p>Japanese ⇆ Chinese, English, Korean, Spanish, Thai, German, Arabic</p><p>Italian ⇆ Chinese, English, Spanish, German, Russian, Arabic</p><p>Thai ⇆ Chinese, English, Japanese, Korean, Spanish, Arabic</p><p>French ⇆ Chinese, English, Spanish, German, Russian, Arabic</p><p>* We will keep updating. Kindly be noticed that please download the offline package through “Setting” before using offline translation.You can use the above offline language pairs on the plane.</p>"
+            "row_content": "<p>53 Pairs of Language Offline Packs</p><p>Chinese ⇆ English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian, Arabic</p><p>English ⇆ Chinese, Japanese, Korean, Thai, French, Italian, Spanish, German, Russian, Arabic</p><p>Spanish ⇆ Chinese, English, Japanese, Korean, Thai, German, French, Italian, Russian, Arabic</p><p>Arabic ⇆ Chinese, English, Japanese, Korean, Spanish, Thai, German, French, Italian, Russian</p><p>Russian ⇆ Chinese, English, Korean, Spanish, German, French, Italian, Arabic</p><p>German ⇆ Chinese, English, Japanese, Spanish, French, Italian, Russian, Arabic</p><p>Korean ⇆ Chinese, English, Japanese, Spanish, Thai, Russian, Arabic</p><p>Japanese ⇆ Chinese, English, Korean, Spanish, Thai, German, Arabic</p><p>Italian ⇆ Chinese, English, Spanish, German, Russian, Arabic</p><p>Thai ⇆ Chinese, English, Japanese, Korean, Spanish, Arabic</p><p>French ⇆ Chinese, English, Spanish, German, Russian, Arabic</p><p>* We will keep updating. Kindly be noticed that please download the offline package through “Setting” before using offline translation.You can use the above offline language pairs on the plane.</p>"
           }
         },
         "b2": {

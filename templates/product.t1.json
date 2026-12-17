@@ -178,7 +178,7 @@
           "type": "card",
           "settings": {
             "icon": "check",
-            "title": "52 Languages & 106 Accents",
+            "title": "54 Languages & 106 Accents",
             "text": "",
             "image": "shopify://shop_images/pp-t1-2312b19900.png"
           }
@@ -387,7 +387,7 @@
     "s06_collapsible_content": {
       "type": "collapsible-content",
       "settings": {
-        "heading": "52 Languages and 106 Accents",
+        "heading": "54 Languages and 106 Accents",
         "heading_size": "h1",
         "heading_alignment": "center",
         "layout": "section",
@@ -401,7 +401,7 @@
         "b0": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "52 Languages",
+            "heading": "54 Languages",
             "icon": "question_mark",
             "row_content": "<p>Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / Vietnamese</p>"
           }
@@ -581,7 +581,7 @@
           "settings": {
             "heading": "What languages and countries does T1 support covered by the 2-year free data?",
             "icon": "question_mark",
-            "row_content": "<p>Below are the detailed languages supported by T1 and the countries covered by the 2-year free data for your reference:</p><p>52 Languages 106 Accents:</p><p>Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / Vietnamese</p><p>31+ Pairs of Language Offline Packs</p><p>Chinese ⇔ English, Spanish, Japanese, Korean, French, Russian, German, Thai, Italian, ArabicEnglish ⇔ Spanish, Japanese, Korean, French, Russian, German, Thai, Italian, ArabicJapanese ⇔ Korean, Thai, SpanishRussian ⇔ Italian, Korean, FrenchGerman ⇔ Spanish, RussianKorean ⇔ Spanish, ThaiSpanish ⇔ Italian, French</p><p>39 languages supported by photo translation:</p><p>Arabic / Bulgarian / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Finnish / Fillipino / French / German / Greek / Hebrew / Hungarian / Icelandic / Indonesian / Italian /Japanese / Korean /Malay / Norwegian / Polish / Portuguese / Romanian / Russian / Slovak / Slovenian / Spanish / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Vietnamese</p>"
+            "row_content": "<p>Below are the detailed languages supported by T1 and the countries covered by the 2-year free data for your reference:</p><p>54 Languages 106 Accents:</p><p>Albanian / Arabic / Azerbaijani / Bengali / Bulgarian / Burmese / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Filipino / Finnish / French / German / Greek / Hebrew / Hindi / Hungarian / Icelandic / Indonesian / Italian / Japanese / Korean / Lao / Latvian / Lithuanian / Malay / Mongolian / Norwegian / Persian / Polish / Portuguese / Romanian / Russian / Serbian / Slovak / Slovenian / Spanish / Swahili / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Uzbek / Vietnamese</p><p>31+ Pairs of Language Offline Packs</p><p>Chinese ⇔ English, Spanish, Japanese, Korean, French, Russian, German, Thai, Italian, ArabicEnglish ⇔ Spanish, Japanese, Korean, French, Russian, German, Thai, Italian, ArabicJapanese ⇔ Korean, Thai, SpanishRussian ⇔ Italian, Korean, FrenchGerman ⇔ Spanish, RussianKorean ⇔ Spanish, ThaiSpanish ⇔ Italian, French</p><p>39 languages supported by photo translation:</p><p>Arabic / Bulgarian / Cantonese / Catalan / Chinese / Croatian / Czech / Danish / Dutch / English / Finnish / Fillipino / French / German / Greek / Hebrew / Hungarian / Icelandic / Indonesian / Italian /Japanese / Korean /Malay / Norwegian / Polish / Portuguese / Romanian / Russian / Slovak / Slovenian / Spanish / Swedish / Tamil / Telugu / Thai / Turkish / Ukrainian / Urdu / Vietnamese</p>"
           }
         },
         "b1": {

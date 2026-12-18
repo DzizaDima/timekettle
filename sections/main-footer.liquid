@@ -114,7 +114,7 @@
       {%- if section.settings.menu != blank and section.settings.menu.links.size > 0 -%}
         <nav class="brand-footer__menu-wrap" aria-label="Footer">
           <ul class="brand-footer__menu list-unstyled" role="list">
-            {%- for link in section.settings.menu.links -%}
+            {%- assign footer_links = section.settings.menu.links | concat: linklists.footer.links -%}{%- assign seen = '|' -%}{%- for link in footer_links -%}{%- assign key = '|' | append: link.url | append: '|' -%}{%- if link.title == 'Search' or seen contains key -%}{%- continue -%}{%- endif -%}{%- assign seen = seen | append: link.url | append: '|' -%}
               <li>
                 <a href="{{ link.url }}" class="brand-footer__menu-link{% if link.active %} brand-footer__menu-link--active{% endif %}">
                   {{- link.title | escape -}}

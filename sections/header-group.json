@@ -18,7 +18,7 @@
           "type": "feature",
           "settings": {
             "icon": "map-pin",
-            "text": "Christmas Sale – up to 20% off"
+            "text": "In Stock in the UK"
           }
         },
         "feature-2": {
@@ -32,14 +32,14 @@
           "type": "feature",
           "settings": {
             "icon": "tick",
-            "text": "Extra £10 off with code XMAS10"
+            "text": "Get £20 off your first order"
           }
         },
         "feature-4": {
           "type": "feature",
           "settings": {
             "icon": "globe",
-            "text": "Order by 22 Dec for Christmas"
+            "text": "14-Day Returns"
           }
         },
         "feature-5": {
